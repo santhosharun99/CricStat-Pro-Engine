@@ -296,7 +296,7 @@ def main():
         
         # Return to Portfolio using Python (Bypassing Browser Security)
         # Return to Portfolio (Cloud Compatible)
-        portfolio_url = os.getenv("PORTFOLIO_URL", "https://santhosharun99.github.io/sports_portfolio/")
+        portfolio_url = os.getenv("PORTFOLIO_URL", "https://santhosharun99.github.io/portfolio/")
         st.link_button("⬅️ Return to Portfolio", portfolio_url, help="Go back to the main portfolio")
 
     # Main Content
